@@ -13,6 +13,11 @@ Browserbasiertes Multiplayer-Stichkartenspiel im Mittelalter-Fantasy-Stil, mit K
 | `apps/server`     | Node.js-Server: liefert den Client aus, `/api/status`, später Räume |
 | `apps/client`     | Web-Client: React + Vite, Deutsch/Englisch, skalierendes Layout     |
 
+## Stand
+
+Phasen 0–2 sind umgesetzt: Im Browser kann man **solo gegen 2–5 Bots** (Lehrling oder Magier) spielen,
+mit allen Regelvarianten. Online-Mehrspieler folgt in Phase 3.
+
 ## Entwicklung
 
 Voraussetzungen: Node.js ≥ 22, pnpm 10 (`corepack enable`).

@@ -42,6 +42,8 @@ body,
 #root {
   height: 100%;
   margin: 0;
+  /* clip (not hidden): the page must never scroll, not even to a focused card */
+  overflow: clip;
 }
 
 body {
@@ -317,10 +319,19 @@ body {
 
 .card3d {
   --card-color: var(--ink);
+  /* Card-local unit: all inner sizes scale with the card size. */
+  --cw: 136;
+  --c: calc(var(--cw) / 136 * var(--u));
   position: relative;
-  width: calc(136 * var(--u));
+  display: block;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  color: inherit;
+  width: calc(136 * var(--c));
   aspect-ratio: 5 / 7;
-  perspective: calc(900 * var(--u));
+  perspective: calc(900 * var(--c));
   transform-style: preserve-3d;
 }
 
@@ -341,38 +352,38 @@ body {
 .card3d::before {
   content: '';
   position: absolute;
-  inset: calc(8 * var(--u)) calc(4 * var(--u)) calc(-6 * var(--u));
-  border-radius: calc(12 * var(--u));
+  inset: calc(8 * var(--c)) calc(4 * var(--c)) calc(-6 * var(--c));
+  border-radius: calc(12 * var(--c));
   background: rgba(0, 0, 0, 0.6);
-  filter: blur(calc(9 * var(--u)));
-  transform: translateZ(calc(-30 * var(--u)));
+  filter: blur(calc(9 * var(--c)));
+  transform: translateZ(calc(-30 * var(--c)));
 }
 
 /* Card thickness: a cream layer just behind the face. */
 .card3d__edge {
   position: absolute;
   inset: 0;
-  border-radius: calc(10 * var(--u));
+  border-radius: calc(10 * var(--c));
   background: linear-gradient(90deg, #cfc2a0, #f1e8cf 50%, #cfc2a0);
-  transform: translateZ(calc(-3 * var(--u)));
-  box-shadow: 0 0 0 calc(1 * var(--u)) rgba(0, 0, 0, 0.35);
+  transform: translateZ(calc(-3 * var(--c)));
+  box-shadow: 0 0 0 calc(1 * var(--c)) rgba(0, 0, 0, 0.35);
 }
 
 .card3d__face {
   --card-color: var(--ink);
   position: absolute;
   inset: 0;
-  border-radius: calc(10 * var(--u));
+  border-radius: calc(10 * var(--c));
   color: var(--card-color);
   font-family: var(--font-heading);
   font-weight: 700;
   overflow: hidden;
-  transform: translateZ(calc(1 * var(--u)));
+  transform: translateZ(calc(1 * var(--c)));
   backface-visibility: hidden;
   background: linear-gradient(160deg, #fffaf0, #f1e5c8);
   box-shadow:
-    inset 0 0 0 calc(1 * var(--u)) rgba(255, 255, 255, 0.7),
-    inset 0 0 calc(16 * var(--u)) rgba(150, 110, 50, 0.28);
+    inset 0 0 0 calc(1 * var(--c)) rgba(255, 255, 255, 0.7),
+    inset 0 0 calc(16 * var(--c)) rgba(150, 110, 50, 0.28);
 }
 
 /* Paper fibres over the printed face. */
@@ -380,7 +391,7 @@ body {
   content: '';
   position: absolute;
   inset: 0;
-  background: url('/textures/parchment.svg') center / calc(260 * var(--u));
+  background: url('/textures/parchment.svg') center / calc(260 * var(--c));
   mix-blend-mode: multiply;
   opacity: 0.32;
   pointer-events: none;
@@ -413,56 +424,83 @@ body {
 /* Printed inner frame, gold for the special cards. */
 .card__frame {
   position: absolute;
-  inset: calc(7 * var(--u));
-  border: calc(2 * var(--u)) solid var(--card-color);
-  border-radius: calc(5 * var(--u));
+  inset: calc(7 * var(--c));
+  border: calc(2 * var(--c)) solid var(--card-color);
+  border-radius: calc(5 * var(--c));
   opacity: 0.85;
 }
 
 .card--arcane .card__frame {
   border-color: var(--gold-dark);
   box-shadow:
-    0 0 0 calc(2 * var(--u)) rgba(246, 221, 138, 0.7),
-    inset 0 0 calc(10 * var(--u)) rgba(212, 175, 55, 0.5);
+    0 0 0 calc(2 * var(--c)) rgba(246, 221, 138, 0.7),
+    inset 0 0 calc(10 * var(--c)) rgba(212, 175, 55, 0.5);
 }
 
 .card__corner {
   position: absolute;
-  font-size: calc(22 * var(--u));
+  font-size: calc(22 * var(--c));
   line-height: 1;
 }
 
 .card__corner--top {
-  top: calc(14 * var(--u));
-  left: calc(16 * var(--u));
+  top: calc(14 * var(--c));
+  left: calc(16 * var(--c));
 }
 .card__corner--bottom {
-  bottom: calc(14 * var(--u));
-  right: calc(16 * var(--u));
+  bottom: calc(14 * var(--c));
+  right: calc(16 * var(--c));
   transform: rotate(180deg);
 }
 
-/* Debossed centre numeral, as if stamped into the paper. */
+/* Debossed centre numeral over the house emblem, as if stamped into the paper. */
 .card__center {
   position: absolute;
   inset: 0;
   display: grid;
   place-items: center;
-  font-size: calc(58 * var(--u));
+}
+
+.card__emblem {
+  grid-area: 1 / 1;
+  width: 62%;
+  opacity: 0.16;
+}
+
+.card--arcane .card__emblem {
+  opacity: 0.3;
+  color: var(--gold-dark);
+}
+
+.card__rank {
+  grid-area: 1 / 1;
+  font-size: calc(56 * var(--c));
   text-shadow:
-    0 calc(1 * var(--u)) 0 rgba(255, 255, 255, 0.55),
-    0 calc(-1 * var(--u)) 0 rgba(0, 0, 0, 0.25);
+    0 calc(1 * var(--c)) 0 rgba(255, 255, 255, 0.6),
+    0 calc(-1 * var(--c)) 0 rgba(0, 0, 0, 0.25);
+}
+
+.card__corner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: calc(3 * var(--c));
+}
+
+.card__corner-icon {
+  width: calc(16 * var(--c));
+  height: calc(16 * var(--c));
 }
 
 .card__label {
   position: absolute;
   left: 0;
   right: 0;
-  bottom: calc(40 * var(--u));
-  font-size: max(9px, calc(11 * var(--u)));
+  bottom: calc(40 * var(--c));
+  font-size: max(9px, calc(11 * var(--c)));
   font-weight: 400;
   text-align: center;
-  padding: 0 calc(10 * var(--u));
+  padding: 0 calc(10 * var(--c));
 }
 
 /* Specular highlight that follows the pointer. */

@@ -10,7 +10,7 @@
     "solo": "Solo against bots",
     "createRoom": "Create room",
     "joinRoom": "Join room",
-    "comingSoon": "Coming soon"
+    "comingSoon": "Online rooms arrive in phase 3"
   },
   "settings": {
     "language": "Language",
@@ -35,5 +35,80 @@
   },
   "preview": {
     "title": "The Cards"
+  },
+  "setup": {
+    "title": "Solo against bots",
+    "opponents": "Opponents",
+    "opponentCount": "{{count}} bots",
+    "bot": "Bot",
+    "level": "Strength",
+    "rules": "Rules",
+    "forbidEvenBids": "No even bids",
+    "forbidEvenBidsHint": "The sum of all bids must not equal the number of cards.",
+    "simultaneousBids": "Hidden bids",
+    "simultaneousBidsHint": "Everybody bids at once; bids are revealed afterwards.",
+    "length": "Game length",
+    "lengthFull": "Full game",
+    "lengthEverySecond": "Short (every second round)",
+    "speed": "Bot speed",
+    "speedNormal": "Leisurely",
+    "speedFast": "Fast",
+    "back": "Back",
+    "start": "Start game"
+  },
+  "levels": {
+    "apprentice": "Apprentice",
+    "mage": "Mage"
+  },
+  "game": {
+    "defaultName": "Player",
+    "round": "Round {{current}} of {{total}}",
+    "trump": "Trump",
+    "noTrump": "No trump",
+    "trumpPending": "being chosen",
+    "dealer": "Dealer",
+    "bid": "Bid",
+    "tricks": "Tricks",
+    "points": "Points",
+    "total": "Total",
+    "hasBid": "has bid",
+    "notBid": "–",
+    "chronicle": "Chronicle",
+    "leave": "Leave game",
+    "leaveConfirm": "The current game will be lost. Leave anyway?",
+    "you": "You",
+    "prompt": {
+      "chooseTrump": "An Arcane was turned up – choose the trump suit!",
+      "othersChooseTrump": "{{name}} is choosing the trump suit …",
+      "yourBid": "How many tricks will you take?",
+      "othersBid": "{{name}} is considering a bid …",
+      "waitingBids": "Waiting for the other bids …",
+      "yourTurn": "Your turn.",
+      "othersTurn": "{{name}} is playing …",
+      "trickWonBy": "{{name}} takes the trick.",
+      "trickWonByYou": "You take the trick!"
+    },
+    "bidDialog": {
+      "title": "Your bid",
+      "sumSoFar": "Bid so far: {{sum}} of {{cards}} tricks",
+      "forbidden": "Not allowed under “No even bids”"
+    },
+    "trumpDialog": {
+      "title": "Choose trump"
+    },
+    "roundResult": {
+      "title": "End of round {{round}}",
+      "next": "Next round",
+      "hit": "Spot on!"
+    },
+    "gameOver": {
+      "title": "The game is decided",
+      "winner": "{{name}} wins!",
+      "winnerYou": "You win!",
+      "tie": "Tie: {{names}}",
+      "place": "Place",
+      "again": "Play again",
+      "menu": "Main menu"
+    }
   }
 }

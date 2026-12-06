@@ -1,7 +1,7 @@
 # Konzept: Online-Stichkartenspiel im Mittelalter-Fantasy-Stil
 
 > **Spielname:** _Arkanum_ (siehe Abschnitt 2.4)
-> **Stand:** Konzept v0.4 – Dezember 2026 (Name _Arkanum_, Sonderkarten _Arkane_ und _Gaukler_, realistischer 2.5D-Look)
+> **Stand:** Konzept v0.5 – Dezember 2026 (Phasen 0–2 umgesetzt)
 
 ---
 
@@ -286,6 +286,17 @@ Befehle direkt im Terminal bzw. über `docker attach`:
 ## 9. Phasenplan
 
 Jede Phase endet mit einem **lauffähigen, testbaren Stand**. Aufwandsangaben sind grobe Schätzungen.
+
+**Stand der Umsetzung**
+
+| Phase | Status    | Ergebnis                                                                                                                              |
+| ----- | --------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| 0     | ✅ fertig | Monorepo, CI (mit SHA-256-Checkout), Server-Grundgerüst, DE/EN, Skalierung                                                            |
+| 1     | ✅ fertig | Regel-Engine mit allen Varianten; 1.100 Zufallspartien im Test                                                                        |
+| 2     | ✅ fertig | Solo gegen Bots im Browser: Spieltisch, Hand-Fächer bis 20 Karten, Ansage, Trumpfwahl, Chronik, Wertung; Bots _Lehrling_ und _Magier_ |
+| 3–9   | ⏳ offen  |                                                                                                                                       |
+
+Bot-Stärke (Simulation, je 200 Partien, Anteil exakt getroffener Ansagen): _Magier_ 40–76 % je nach Spielerzahl, _Lehrling_ 24–39 %. Der Magier gewinnt deutlich häufiger.
 
 ### Phase 0 – Grundlagen _(~2–3 Tage)_
 

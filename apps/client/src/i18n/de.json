@@ -10,7 +10,7 @@
     "solo": "Solo gegen Bots",
     "createRoom": "Raum erstellen",
     "joinRoom": "Raum beitreten",
-    "comingSoon": "Bald verfügbar"
+    "comingSoon": "Online-Räume folgen in Phase 3"
   },
   "settings": {
     "language": "Sprache",
@@ -35,5 +35,80 @@
   },
   "preview": {
     "title": "Die Karten"
+  },
+  "setup": {
+    "title": "Solo gegen Bots",
+    "opponents": "Mitspieler",
+    "opponentCount": "{{count}} Bots",
+    "bot": "Bot",
+    "level": "Stärke",
+    "rules": "Regeln",
+    "forbidEvenBids": "Kein Aufgehen",
+    "forbidEvenBidsHint": "Die Summe der Ansagen darf nicht der Kartenzahl entsprechen.",
+    "simultaneousBids": "Verdeckte Ansage",
+    "simultaneousBidsHint": "Alle sagen gleichzeitig an; die Ansagen werden erst danach gezeigt.",
+    "length": "Spiellänge",
+    "lengthFull": "Volle Partie",
+    "lengthEverySecond": "Kurz (jede zweite Runde)",
+    "speed": "Bot-Tempo",
+    "speedNormal": "Gemächlich",
+    "speedFast": "Schnell",
+    "back": "Zurück",
+    "start": "Spiel beginnen"
+  },
+  "levels": {
+    "apprentice": "Lehrling",
+    "mage": "Magier"
+  },
+  "game": {
+    "defaultName": "Spieler",
+    "round": "Runde {{current}} von {{total}}",
+    "trump": "Trumpf",
+    "noTrump": "Kein Trumpf",
+    "trumpPending": "wird gewählt",
+    "dealer": "Geber",
+    "bid": "Ansage",
+    "tricks": "Stiche",
+    "points": "Punkte",
+    "total": "Gesamt",
+    "hasBid": "hat angesagt",
+    "notBid": "–",
+    "chronicle": "Chronik",
+    "leave": "Spiel verlassen",
+    "leaveConfirm": "Die laufende Partie geht verloren. Wirklich verlassen?",
+    "you": "Du",
+    "prompt": {
+      "chooseTrump": "Eine Arkane wurde aufgedeckt – wähle die Trumpffarbe!",
+      "othersChooseTrump": "{{name}} wählt die Trumpffarbe …",
+      "yourBid": "Wie viele Stiche wirst du machen?",
+      "othersBid": "{{name}} überlegt die Ansage …",
+      "waitingBids": "Warte auf die übrigen Ansagen …",
+      "yourTurn": "Du bist am Zug.",
+      "othersTurn": "{{name}} ist am Zug …",
+      "trickWonBy": "{{name}} gewinnt den Stich.",
+      "trickWonByYou": "Du gewinnst den Stich!"
+    },
+    "bidDialog": {
+      "title": "Deine Ansage",
+      "sumSoFar": "Bisher angesagt: {{sum}} von {{cards}} Stichen",
+      "forbidden": "Wegen „Kein Aufgehen“ nicht erlaubt"
+    },
+    "trumpDialog": {
+      "title": "Trumpf wählen"
+    },
+    "roundResult": {
+      "title": "Ende der Runde {{round}}",
+      "next": "Nächste Runde",
+      "hit": "Getroffen!"
+    },
+    "gameOver": {
+      "title": "Die Partie ist entschieden",
+      "winner": "{{name}} gewinnt!",
+      "winnerYou": "Du gewinnst!",
+      "tie": "Gleichstand: {{names}}",
+      "place": "Platz",
+      "again": "Noch eine Partie",
+      "menu": "Hauptmenü"
+    }
   }
 }

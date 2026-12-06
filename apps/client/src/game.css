@@ -1,0 +1,852 @@
+/* ==========================================================================
+   Card sizes and card back
+   ========================================================================== */
+
+.card3d--preview {
+  --cw: 136;
+}
+.card3d--hand {
+  --cw: 150;
+}
+.card3d--trick {
+  --cw: 116;
+}
+.card3d--mini {
+  --cw: 56;
+}
+
+/* Small cards: hide the inner details that would turn into noise. */
+.card3d--mini .card__corner--bottom,
+.card3d--mini .card__corner-icon,
+.card3d--mini .card__emblem {
+  display: none;
+}
+.card3d--mini .card__corner--top {
+  top: calc(9 * var(--c));
+  left: calc(10 * var(--c));
+  font-size: calc(26 * var(--c));
+}
+.card3d--mini .card__rank {
+  font-size: calc(64 * var(--c));
+}
+.card3d--mini::before {
+  filter: blur(calc(5 * var(--c)));
+}
+
+.card3d__back {
+  background:
+    radial-gradient(circle at 50% 50%, rgba(212, 175, 55, 0.25), transparent 45%),
+    repeating-linear-gradient(
+      45deg,
+      rgba(255, 255, 255, 0.05) 0 calc(4 * var(--c)),
+      transparent calc(4 * var(--c)) calc(10 * var(--c))
+    ),
+    linear-gradient(160deg, #3b1e5e, #1d1033);
+  box-shadow:
+    inset 0 0 0 calc(5 * var(--c)) #2a1645,
+    inset 0 0 0 calc(7 * var(--c)) var(--gold-dark),
+    inset 0 0 calc(20 * var(--c)) rgba(0, 0, 0, 0.6);
+}
+.card3d__back::after {
+  display: none;
+}
+
+.card__back-seal {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+}
+
+.card__back-rune {
+  width: 46%;
+  color: var(--gold);
+  filter: drop-shadow(0 0 calc(6 * var(--c)) rgba(246, 221, 138, 0.6));
+}
+
+/* Interaction states */
+button.card3d {
+  cursor: default;
+}
+button.card3d.is-playable {
+  cursor: pointer;
+}
+button.card3d:focus-visible {
+  outline: calc(3 * var(--u)) solid var(--gold-light);
+  outline-offset: calc(4 * var(--u));
+  border-radius: calc(10 * var(--u));
+}
+
+.card3d.is-dimmed .card3d__face {
+  filter: brightness(0.55) saturate(0.6);
+}
+
+.card3d.is-highlight .card3d__face {
+  box-shadow:
+    0 0 0 calc(3 * var(--c)) var(--gold-light),
+    0 0 calc(24 * var(--c)) rgba(246, 221, 138, 0.9);
+}
+
+.suit-text--dragon {
+  color: #e0574f;
+}
+.suit-text--gryphon {
+  color: #6aa0e6;
+}
+.suit-text--stag {
+  color: #6dbb72;
+}
+.suit-text--lion {
+  color: #f0c24a;
+}
+
+.inline-icon {
+  width: 1.1em;
+  height: 1.1em;
+  vertical-align: -0.18em;
+}
+
+/* ==========================================================================
+   Setup screen
+   ========================================================================== */
+
+.title--small h1 {
+  font-size: calc(72 * var(--u));
+}
+
+.screen--setup {
+  grid-template-rows: auto 1fr;
+}
+
+.panel--wide {
+  width: calc(760 * var(--u));
+  max-width: 94vw;
+  gap: calc(18 * var(--u));
+}
+
+.panel__heading {
+  font-family: var(--font-heading);
+  font-size: calc(22 * var(--u));
+  margin: 0 0 calc(10 * var(--u));
+  border-bottom: calc(1 * var(--u)) solid rgba(60, 35, 10, 0.35);
+  padding-bottom: calc(4 * var(--u));
+}
+
+.segmented {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: calc(8 * var(--u));
+}
+
+.segmented button,
+.bar-button {
+  font-family: var(--font-heading);
+  font-size: calc(17 * var(--u));
+  padding: calc(8 * var(--u)) calc(10 * var(--u));
+  border-radius: calc(6 * var(--u));
+  border: calc(2 * var(--u)) solid rgba(60, 35, 10, 0.45);
+  background: rgba(255, 250, 235, 0.35);
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.segmented button.is-active {
+  background: var(--wine);
+  border-color: #3a0c12;
+  color: #f5e3c0;
+  box-shadow: inset 0 calc(2 * var(--u)) calc(4 * var(--u)) rgba(0, 0, 0, 0.4);
+}
+
+.bot-list {
+  list-style: none;
+  margin: calc(12 * var(--u)) 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: calc(8 * var(--u)) calc(20 * var(--u));
+}
+
+.bot-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: calc(10 * var(--u));
+}
+
+.bot-list__name {
+  font-style: italic;
+}
+
+select {
+  font: inherit;
+  font-size: calc(17 * var(--u));
+}
+
+.panel select {
+  padding: calc(4 * var(--u)) calc(8 * var(--u));
+  border-radius: calc(4 * var(--u));
+  border: calc(1 * var(--u)) solid rgba(60, 35, 10, 0.5);
+  background: rgba(255, 250, 235, 0.6);
+  color: var(--ink);
+}
+
+.check {
+  display: flex;
+  gap: calc(12 * var(--u));
+  align-items: flex-start;
+  margin-bottom: calc(10 * var(--u));
+  cursor: pointer;
+}
+
+.check input {
+  width: calc(20 * var(--u));
+  height: calc(20 * var(--u));
+  margin-top: calc(4 * var(--u));
+  accent-color: var(--wine);
+}
+
+.check small {
+  display: block;
+  font-style: italic;
+  font-size: max(13px, calc(15 * var(--u)));
+  opacity: 0.75;
+}
+
+.setup-row {
+  display: flex;
+  gap: calc(30 * var(--u));
+}
+
+.setup-row label {
+  display: grid;
+  gap: calc(4 * var(--u));
+  font-family: var(--font-heading);
+  font-size: calc(16 * var(--u));
+}
+
+.actions--two {
+  grid-template-columns: 1fr 1fr;
+}
+
+.seal-button--plain {
+  background:
+    radial-gradient(ellipse 80% 55% at 38% 22%, rgba(255, 255, 255, 0.25), transparent 70%),
+    radial-gradient(circle at 50% 60%, #6b5134, #4a361f 62%, #2b1e10);
+  box-shadow:
+    inset 0 calc(-5 * var(--u)) calc(7 * var(--u)) rgba(0, 0, 0, 0.45),
+    0 calc(5 * var(--u)) 0 #1f150b,
+    0 calc(10 * var(--u)) calc(14 * var(--u)) rgba(0, 0, 0, 0.5);
+}
+
+/* ==========================================================================
+   Game screen layout
+   ========================================================================== */
+
+.game {
+  position: relative;
+  height: 100%;
+  overflow: clip;
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: auto 1fr calc(250 * var(--u));
+  grid-template-areas:
+    'bar'
+    'table'
+    'hand';
+}
+
+.game--chronicle {
+  grid-template-columns: 1fr calc(340 * var(--u));
+  grid-template-areas:
+    'bar bar'
+    'table chronicle'
+    'hand chronicle';
+}
+
+/* In the game the table fills more of the screen. */
+.scene--game .scene__table {
+  top: 18%;
+  transform: rotateX(55deg);
+}
+
+.game__bar {
+  grid-area: bar;
+  position: relative;
+  z-index: 20;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: calc(16 * var(--u));
+  padding: calc(12 * var(--u)) calc(24 * var(--u));
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.65), transparent);
+}
+
+.game__round {
+  font-family: var(--font-heading);
+  font-size: calc(20 * var(--u));
+  color: var(--gold-light);
+}
+
+.game__prompt {
+  font-style: italic;
+  font-size: calc(24 * var(--u));
+  text-align: center;
+  color: #f3e5c4;
+  text-shadow: 0 calc(2 * var(--u)) calc(6 * var(--u)) #000;
+  min-width: calc(400 * var(--u));
+}
+
+.game__bar-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: calc(10 * var(--u));
+}
+
+.bar-button {
+  color: #f3e5c4;
+  background: rgba(30, 18, 10, 0.6);
+  border-color: rgba(212, 175, 55, 0.45);
+  font-size: max(13px, calc(16 * var(--u)));
+}
+
+.bar-button[aria-pressed='true'] {
+  background: rgba(122, 31, 43, 0.8);
+}
+
+/* ==========================================================================
+   Table: seats, trick, trump
+   ========================================================================== */
+
+.table {
+  grid-area: table;
+  position: relative;
+  min-height: 0;
+}
+
+.seat {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  display: grid;
+  justify-items: center;
+  gap: calc(4 * var(--u));
+  z-index: 3;
+}
+
+.seat__hand {
+  position: relative;
+  height: calc(70 * var(--u));
+  width: calc(140 * var(--u));
+}
+
+.seat__back {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  transform: translateX(calc(-50% + var(--i) * 14 * var(--u))) rotate(calc(var(--i) * 7deg));
+  transform-origin: 50% 150%;
+}
+
+.seat__plate,
+.my-plate {
+  display: flex;
+  align-items: center;
+  gap: calc(10 * var(--u));
+  padding: calc(8 * var(--u)) calc(14 * var(--u)) calc(8 * var(--u)) calc(8 * var(--u));
+  border-radius: calc(10 * var(--u));
+  background: linear-gradient(180deg, rgba(40, 24, 14, 0.92), rgba(20, 12, 7, 0.92));
+  border: calc(1 * var(--u)) solid rgba(212, 175, 55, 0.4);
+  box-shadow:
+    0 calc(8 * var(--u)) calc(18 * var(--u)) rgba(0, 0, 0, 0.6),
+    inset 0 calc(1 * var(--u)) 0 rgba(255, 255, 255, 0.08);
+  min-width: calc(220 * var(--u));
+  transition:
+    box-shadow 250ms ease,
+    border-color 250ms ease;
+}
+
+.seat.is-active .seat__plate,
+.my-plate.is-active {
+  border-color: var(--gold-light);
+  box-shadow:
+    0 0 0 calc(2 * var(--u)) rgba(246, 221, 138, 0.6),
+    0 0 calc(30 * var(--u)) rgba(255, 190, 80, 0.55),
+    0 calc(8 * var(--u)) calc(18 * var(--u)) rgba(0, 0, 0, 0.6);
+}
+
+/* Heraldic shield with the player's initial. */
+.crest {
+  flex: none;
+  width: calc(48 * var(--u));
+  height: calc(56 * var(--u));
+  display: grid;
+  place-items: center;
+  font-family: var(--font-title);
+  font-size: calc(24 * var(--u));
+  color: var(--gold-light);
+  background:
+    radial-gradient(ellipse 70% 45% at 40% 25%, rgba(255, 255, 255, 0.3), transparent 70%),
+    linear-gradient(160deg, #2c4a7a, #142640);
+  clip-path: polygon(0 0, 100% 0, 100% 55%, 50% 100%, 0 55%);
+  text-shadow: 0 calc(2 * var(--u)) calc(2 * var(--u)) #000;
+}
+
+.crest--me {
+  background:
+    radial-gradient(ellipse 70% 45% at 40% 25%, rgba(255, 255, 255, 0.3), transparent 70%),
+    linear-gradient(160deg, #8c2a36, #4a0f18);
+}
+
+.seat__info {
+  display: grid;
+  gap: calc(2 * var(--u));
+  font-size: max(12px, calc(16 * var(--u)));
+}
+
+.seat__name {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  color: #f3e5c4;
+  font-size: max(13px, calc(18 * var(--u)));
+  white-space: nowrap;
+}
+
+.seat__meta {
+  display: flex;
+  gap: calc(10 * var(--u));
+  opacity: 0.8;
+  font-style: italic;
+}
+
+.badge {
+  margin-left: calc(8 * var(--u));
+  padding: calc(1 * var(--u)) calc(6 * var(--u));
+  border-radius: calc(4 * var(--u));
+  font-size: max(11px, calc(13 * var(--u)));
+  font-weight: 400;
+  background: var(--gold-dark);
+  color: #fff3cf;
+}
+
+.bid-status {
+  display: flex;
+  gap: calc(14 * var(--u));
+  color: #e2cfa2;
+}
+
+.bid-status strong {
+  color: #fff;
+  font-family: var(--font-heading);
+}
+
+.bid-status .is-on-target strong {
+  color: #8fe08f;
+}
+
+.my-plate {
+  grid-area: hand;
+  align-self: end;
+  justify-self: start;
+  margin: 0 0 calc(18 * var(--u)) calc(24 * var(--u));
+  z-index: 6;
+}
+
+/* Trump: deck with the turned-up card, top left of the table. */
+.trump {
+  position: absolute;
+  left: calc(24 * var(--u));
+  top: calc(10 * var(--u));
+  display: flex;
+  align-items: center;
+  gap: calc(16 * var(--u));
+  z-index: 2;
+}
+
+.trump__deck {
+  position: relative;
+  width: calc(100 * var(--u));
+  height: calc(90 * var(--u));
+}
+
+.trump__deck-card {
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+.trump__deck-card:nth-child(2) {
+  left: calc(3 * var(--u));
+  top: calc(-3 * var(--u));
+}
+
+.trump__card {
+  position: absolute;
+  left: calc(36 * var(--u));
+  top: calc(4 * var(--u));
+  transform: rotate(8deg);
+}
+
+.trump__label {
+  display: grid;
+  font-size: max(13px, calc(16 * var(--u)));
+  color: #e2cfa2;
+  text-shadow: 0 calc(2 * var(--u)) calc(4 * var(--u)) #000;
+}
+
+.trump__label strong {
+  font-family: var(--font-heading);
+  font-size: max(14px, calc(20 * var(--u)));
+}
+
+/* Current trick in the middle of the table. */
+.trick {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.trick__slot {
+  position: absolute;
+  transform: translate(-50%, -50%) rotate(var(--rot));
+  animation: card-in 260ms cubic-bezier(0.2, 0.7, 0.3, 1) both;
+}
+
+@keyframes card-in {
+  from {
+    transform: translate(
+        calc(-50% + var(--from-x) * var(--u)),
+        calc(-50% + var(--from-y) * var(--u))
+      )
+      rotate(calc(var(--rot) * 4)) scale(1.15);
+    opacity: 0.4;
+  }
+}
+
+.trick.is-collecting .trick__slot {
+  transition:
+    transform 400ms ease-in,
+    opacity 400ms ease-in;
+  transform: translate(calc(-50% + var(--to-x) * var(--u)), calc(-50% + var(--to-y) * var(--u)))
+    rotate(var(--rot)) scale(0.55);
+  opacity: 0;
+}
+
+/* ==========================================================================
+   Hand
+   ========================================================================== */
+
+.hand {
+  grid-area: hand;
+  position: relative;
+  margin: 0 calc(260 * var(--u)) 0 calc(280 * var(--u));
+  z-index: 5;
+}
+
+.hand__slot {
+  position: absolute;
+  left: 50%;
+  bottom: calc(-22 * var(--u));
+  transform-origin: 50% 120%;
+  transition: transform 260ms ease;
+}
+
+.hand__lift {
+  transition: transform 160ms ease;
+}
+
+.hand__slot.is-playable:hover .hand__lift,
+.hand__slot.is-playable:focus-within .hand__lift {
+  transform: translateY(calc(-44 * var(--u))) scale(1.05);
+}
+
+.hand.is-my-turn .hand__slot.is-playable .card3d__face {
+  box-shadow:
+    0 0 0 calc(2 * var(--c)) rgba(246, 221, 138, 0.85),
+    0 0 calc(16 * var(--c)) rgba(255, 200, 90, 0.55);
+}
+
+/* ==========================================================================
+   Dialogs, chronicle, overlays
+   ========================================================================== */
+
+.dialog {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 10;
+  padding: calc(22 * var(--u)) calc(30 * var(--u)) calc(26 * var(--u));
+  text-align: center;
+  min-width: calc(420 * var(--u));
+  max-width: 90%;
+  animation: dialog-in 220ms ease-out both;
+}
+
+@keyframes dialog-in {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -46%);
+  }
+}
+
+.dialog h2 {
+  font-family: var(--font-heading);
+  font-size: calc(28 * var(--u));
+  margin: 0 0 calc(6 * var(--u));
+}
+
+.dialog__sub {
+  margin: 0 0 calc(14 * var(--u));
+  font-style: italic;
+}
+
+.bid-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: calc(10 * var(--u));
+  max-width: calc(600 * var(--u));
+  margin: calc(10 * var(--u)) auto 0;
+}
+
+/* Bid coins: embossed gold. */
+.bid-coin {
+  width: calc(56 * var(--u));
+  height: calc(56 * var(--u));
+  border-radius: 50%;
+  border: 0;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: calc(24 * var(--u));
+  color: #4a3408;
+  text-shadow: 0 calc(1 * var(--u)) 0 rgba(255, 255, 255, 0.5);
+  background:
+    radial-gradient(circle at 35% 30%, #fff3c4, transparent 45%),
+    radial-gradient(circle, #e9c75a 55%, #a7801c 70%, #6e5310 100%);
+  box-shadow:
+    0 calc(4 * var(--u)) 0 #5a430c,
+    0 calc(8 * var(--u)) calc(12 * var(--u)) rgba(0, 0, 0, 0.45);
+  cursor: pointer;
+  transition: transform 90ms ease;
+}
+
+.bid-coin:not(:disabled):hover {
+  transform: translateY(calc(-3 * var(--u)));
+}
+
+.bid-coin:disabled {
+  filter: grayscale(1) brightness(0.8);
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.trump-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: calc(12 * var(--u));
+  margin-top: calc(12 * var(--u));
+}
+
+.trump-choice {
+  display: flex;
+  align-items: center;
+  gap: calc(10 * var(--u));
+  padding: calc(12 * var(--u)) calc(16 * var(--u));
+  font-family: var(--font-heading);
+  font-size: calc(17 * var(--u));
+  border-radius: calc(8 * var(--u));
+  border: calc(2 * var(--u)) solid currentColor;
+  background: rgba(20, 12, 7, 0.85);
+  cursor: pointer;
+}
+
+.trump-choice__icon {
+  width: calc(30 * var(--u));
+  height: calc(30 * var(--u));
+}
+
+.chronicle {
+  grid-area: chronicle;
+  position: relative;
+  z-index: 8;
+  margin: calc(8 * var(--u)) calc(16 * var(--u)) calc(16 * var(--u)) 0;
+  padding: calc(14 * var(--u));
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  transform: none;
+}
+
+.chronicle h2 {
+  font-family: var(--font-heading);
+  font-size: calc(22 * var(--u));
+  margin: 0 0 calc(8 * var(--u));
+  text-align: center;
+}
+
+.chronicle__scroll {
+  overflow: auto;
+  min-height: 0;
+}
+
+.chronicle table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: max(12px, calc(15 * var(--u)));
+  text-align: center;
+}
+
+.chronicle th {
+  font-family: var(--font-heading);
+  font-size: max(11px, calc(13 * var(--u)));
+  max-width: calc(70 * var(--u));
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  position: sticky;
+  top: 0;
+  background: var(--parchment);
+}
+
+.chronicle td {
+  border-top: calc(1 * var(--u)) solid rgba(60, 35, 10, 0.2);
+  padding: calc(3 * var(--u)) 0;
+}
+
+.chronicle__total {
+  display: block;
+  font-weight: 700;
+}
+
+.chronicle__detail {
+  display: block;
+  font-size: 0.8em;
+  opacity: 0.7;
+}
+
+.is-hit .chronicle__total,
+.result-table .is-hit .result-table__points {
+  color: #2f6b3a;
+}
+
+.is-miss .chronicle__total,
+.result-table .is-miss .result-table__points {
+  color: #a3262a;
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  background: rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(calc(3 * var(--u)));
+}
+
+.dialog--large {
+  min-width: calc(560 * var(--u));
+  display: grid;
+  gap: calc(16 * var(--u));
+  justify-items: center;
+}
+
+.dialog--large .actions {
+  width: 100%;
+}
+
+.result-table {
+  border-collapse: collapse;
+  font-size: calc(19 * var(--u));
+  min-width: calc(480 * var(--u));
+}
+
+.result-table th,
+.result-table td {
+  padding: calc(5 * var(--u)) calc(12 * var(--u));
+  border-bottom: calc(1 * var(--u)) solid rgba(60, 35, 10, 0.25);
+}
+
+.result-table thead th {
+  font-family: var(--font-heading);
+  font-size: calc(15 * var(--u));
+}
+
+.result-table tbody th {
+  text-align: left;
+  font-family: var(--font-heading);
+}
+
+.result-table__points {
+  font-weight: 700;
+}
+
+.gameover__headline {
+  margin: 0;
+  font-family: var(--font-title);
+  font-size: calc(34 * var(--u));
+  color: var(--gold-dark);
+}
+
+.ranking {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  display: grid;
+  gap: calc(6 * var(--u));
+}
+
+.ranking li {
+  display: grid;
+  grid-template-columns: calc(40 * var(--u)) 1fr auto;
+  font-size: calc(22 * var(--u));
+  padding: calc(4 * var(--u)) calc(12 * var(--u));
+  border-radius: calc(6 * var(--u));
+}
+
+.ranking li.is-first {
+  background: rgba(212, 175, 55, 0.3);
+  font-weight: 700;
+}
+
+.ranking__name {
+  text-align: left;
+}
+
+.ranking__score {
+  font-family: var(--font-heading);
+  text-align: right;
+}
+
+/* ==========================================================================
+   Narrow windows
+   ========================================================================== */
+
+[data-layout='compact'] .game--chronicle {
+  grid-template-columns: 1fr;
+  grid-template-areas:
+    'bar'
+    'table'
+    'hand';
+}
+
+[data-layout='compact'] .chronicle {
+  position: fixed;
+  right: calc(12 * var(--u));
+  top: calc(70 * var(--u));
+  bottom: calc(260 * var(--u));
+  width: calc(340 * var(--u));
+  margin: 0;
+}
+
+[data-layout='compact'] .hand {
+  margin: 0 calc(16 * var(--u)) 0 calc(250 * var(--u));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .trick__slot {
+    animation: none;
+  }
+  .trick.is-collecting .trick__slot,
+  .hand__slot,
+  .hand__lift {
+    transition: none;
+  }
+}
