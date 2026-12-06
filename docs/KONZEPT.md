@@ -1,13 +1,13 @@
 # Konzept: Online-Stichkartenspiel im Mittelalter-Fantasy-Stil
 
-> **Spielname:** *Arkanum* (siehe Abschnitt 2.4)
-> **Stand:** Konzept v0.3 – Dezember 2026 (Name *Arkanum* festgelegt, Sonderkarten *Arkane* und *Gaukler*)
+> **Spielname:** _Arkanum_ (siehe Abschnitt 2.4)
+> **Stand:** Konzept v0.3 – Dezember 2026 (Name _Arkanum_ festgelegt, Sonderkarten _Arkane_ und _Gaukler_)
 
 ---
 
 ## 1. Vision
 
-Ein im Browser laufendes Stichansage-Kartenspiel nach dem Spielprinzip von *Wizard* (Amigo):
+Ein im Browser laufendes Stichansage-Kartenspiel nach dem Spielprinzip von _Wizard_ (Amigo):
 Jede Runde sagen alle Spieler vorher an, wie viele Stiche sie machen werden – Punkte gibt es nur für eine exakte Vorhersage.
 
 - **Multiplayer in Echtzeit** – Freunde treten über einen Lobby-Code oder Einladungslink bei.
@@ -23,41 +23,47 @@ Jede Runde sagen alle Spieler vorher an, wie viele Stiche sie machen werden – 
 ## 2. Spielregeln (Kern)
 
 ### 2.1 Material
+
 60 Karten:
+
 - 4 Farben × Werte 1–13 (52 Karten)
 - 4 × **Arkane** – Symbol **A** (schlägt alles)
 - 4 × **Gaukler** – Symbol **G** (verliert immer)
 
 ### 2.2 Ablauf
-| Schritt | Beschreibung |
-|---|---|
-| **Runden** | 3–6 Spieler. In Runde *n* erhält jeder *n* Karten. Rundenanzahl = 60 / Spielerzahl (3 → 20, 4 → 15, 5 → 12, 6 → 10). |
-| **Trumpf** | Die oberste Karte des Reststapels wird aufgedeckt. Farbkarte → diese Farbe ist Trumpf. Gaukler → kein Trumpf. Arkane → der Geber wählt die Trumpffarbe. In der letzten Runde gibt es keinen Trumpf. |
-| **Ansage** | Reihum (links vom Geber beginnend) sagt jeder an, wie viele Stiche er macht (0 bis *n*). |
-| **Stichspiel** | Farbe muss bedient werden; Arkane und Gaukler dürfen jederzeit gespielt werden. Wird mit einem Gaukler eröffnet, bestimmt die erste Farbkarte die Farbe. Wird mit einer Arkane eröffnet, ist die Farbe frei. |
-| **Stichgewinn** | Erste Arkane gewinnt → sonst höchster Trumpf → sonst höchste Karte der angespielten Farbe. Nur Gaukler im Stich → der erste Gaukler gewinnt. |
-| **Wertung** | Ansage exakt erfüllt: **20 + 10 je Stich**. Daneben: **−10 je Stich Abweichung**. |
+
+| Schritt         | Beschreibung                                                                                                                                                                                                 |
+| --------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **Runden**      | 3–6 Spieler. In Runde _n_ erhält jeder _n_ Karten. Rundenanzahl = 60 / Spielerzahl (3 → 20, 4 → 15, 5 → 12, 6 → 10).                                                                                         |
+| **Trumpf**      | Die oberste Karte des Reststapels wird aufgedeckt. Farbkarte → diese Farbe ist Trumpf. Gaukler → kein Trumpf. Arkane → der Geber wählt die Trumpffarbe. In der letzten Runde gibt es keinen Trumpf.          |
+| **Ansage**      | Reihum (links vom Geber beginnend) sagt jeder an, wie viele Stiche er macht (0 bis _n_).                                                                                                                     |
+| **Stichspiel**  | Farbe muss bedient werden; Arkane und Gaukler dürfen jederzeit gespielt werden. Wird mit einem Gaukler eröffnet, bestimmt die erste Farbkarte die Farbe. Wird mit einer Arkane eröffnet, ist die Farbe frei. |
+| **Stichgewinn** | Erste Arkane gewinnt → sonst höchster Trumpf → sonst höchste Karte der angespielten Farbe. Nur Gaukler im Stich → der erste Gaukler gewinnt.                                                                 |
+| **Wertung**     | Ansage exakt erfüllt: **20 + 10 je Stich**. Daneben: **−10 je Stich Abweichung**.                                                                                                                            |
 
 ### 2.3 Optionale Varianten (Lobby-Einstellungen)
-- *Kein Aufgehen*: Die Summe aller Ansagen darf nicht der Kartenanzahl entsprechen (der letzte Ansager ist eingeschränkt).
-- *Verdeckte Ansage*: Alle sagen gleichzeitig an.
-- *Kurzes Spiel*: nur jede zweite Runde oder eine feste Rundenanzahl.
+
+- _Kein Aufgehen_: Die Summe aller Ansagen darf nicht der Kartenanzahl entsprechen (der letzte Ansager ist eingeschränkt).
+- _Verdeckte Ansage_: Alle sagen gleichzeitig an.
+- _Kurzes Spiel_: nur jede zweite Runde oder eine feste Rundenanzahl.
 
 ### 2.4 Name und eigene Gestaltung
+
 Spielmechaniken sind nicht urheberrechtlich geschützt, **Name, Logo, Illustrationen und Texte** des Originals aber schon („Wizard“ ist eine eingetragene Marke). Deshalb eigener Name und eigene Bezeichnungen:
 
-| Element | Deutsch | Symbol DE | Englisch | Symbol EN |
-|---|---|---|---|---|
-| Höchste Sonderkarte (schlägt alles) | **Arkane** | **A** | **Arcane** | **A** |
-| Niedrigste Sonderkarte (verliert immer) | **Gaukler** | **G** | **Jester** | **J** |
-| Farbe Rot | **Haus des Drachen** | – | *House of the Wyrm* | – |
-| Farbe Blau | **Haus des Greifen** | – | *House of the Gryphon* | – |
-| Farbe Grün | **Haus des Hirsches** | – | *House of the Stag* | – |
-| Farbe Gelb | **Haus des Löwen** | – | *House of the Lion* | – |
+| Element                                 | Deutsch               | Symbol DE | Englisch               | Symbol EN |
+| --------------------------------------- | --------------------- | --------- | ---------------------- | --------- |
+| Höchste Sonderkarte (schlägt alles)     | **Arkane**            | **A**     | **Arcane**             | **A**     |
+| Niedrigste Sonderkarte (verliert immer) | **Gaukler**           | **G**     | **Jester**             | **J**     |
+| Farbe Rot                               | **Haus des Drachen**  | –         | _House of the Wyrm_    | –         |
+| Farbe Blau                              | **Haus des Greifen**  | –         | _House of the Gryphon_ | –         |
+| Farbe Grün                              | **Haus des Hirsches** | –         | _House of the Stag_    | –         |
+| Farbe Gelb                              | **Haus des Löwen**    | –         | _House of the Lion_    | –         |
 
 Der Spielname **Arkanum** und die Sonderkarte **Arkane** gehören zusammen: Die Arkanen sind die Träger der verborgenen Macht, nach der das Spiel benannt ist.
 
 **Kartengestaltung der Sonderkarten**
+
 - **Arkane:** großes **A** in den Ecken, in der Mitte eine leuchtende Rune bzw. ein schwebendes Arkanum-Siegel; violett-goldener Rahmen. Jede der vier Arkanen bekommt ein eigenes Motiv (z. B. Seherin, Runenmeister, Sternendeuter, Flammenrufer), aber dieselbe Spielwirkung.
 - **Gaukler:** großes **G** (EN: **J**) in den Ecken, Narrenkappe, Würfel oder Jonglierbälle; schlichter, grau-bunter Rahmen. Ebenfalls vier unterschiedliche Motive.
 - Die Ecksymbole kommen aus der Sprachdatei, d. h. sie wechseln automatisch mit der Sprache.
@@ -69,13 +75,14 @@ Der Spielname **Arkanum** und die Sonderkarte **Arkane** gehören zusammen: Die 
 
 Es gibt **keine Benutzerkonten**. Jeder Spieler wird über eine im Browser gespeicherte Identität erkannt.
 
-| Bestandteil | Beschreibung | Sichtbar? |
-|---|---|---|
-| **Anzeigename** | Frei wählbar und jederzeit änderbar (2–20 Zeichen, Filter für Steuerzeichen; optional Wortfilter). | ja |
-| **Spieler-Tag** | Eindeutige Kennung, die an den Namen angehängt wird: `Tobi#K7Q2`. Bleibt gleich, auch wenn der Name geändert wird. | ja |
-| **Geheimer Schlüssel** | Zufällige UUID im `localStorage`, dient für Wiederverbindung und Zuordnung. Wird nie anderen Spielern gezeigt. | nein |
+| Bestandteil            | Beschreibung                                                                                                       | Sichtbar? |
+| ---------------------- | ------------------------------------------------------------------------------------------------------------------ | --------- |
+| **Anzeigename**        | Frei wählbar und jederzeit änderbar (2–20 Zeichen, Filter für Steuerzeichen; optional Wortfilter).                 | ja        |
+| **Spieler-Tag**        | Eindeutige Kennung, die an den Namen angehängt wird: `Tobi#K7Q2`. Bleibt gleich, auch wenn der Name geändert wird. | ja        |
+| **Geheimer Schlüssel** | Zufällige UUID im `localStorage`, dient für Wiederverbindung und Zuordnung. Wird nie anderen Spielern gezeigt.     | nein      |
 
 Ablauf:
+
 1. Beim ersten Besuch erzeugt der Client einen geheimen Schlüssel und fragt nach dem Namen.
 2. Der Server vergibt beim ersten Verbinden einen **Tag** (4 Zeichen, Base32 ohne verwechselbare Zeichen wie O/0, I/1) und stellt sicher, dass er auf diesem Server eindeutig ist.
 3. Name änderbar in der Lobby und im Menü; während einer Partie wird die Änderung allen live angezeigt (der Tag bleibt, damit niemand verwechselt wird).
@@ -100,18 +107,19 @@ Hinweise: Löscht ein Spieler seine Browserdaten, bekommt er eine neue Identitä
                      Regeln, Typen, Wertung, Bot-Logik
 ```
 
-| Bereich | Wahl | Begründung |
-|---|---|---|
-| Sprache | **TypeScript** überall | Eine Regel-Engine für Client, Server und Bots |
-| Repo-Struktur | Monorepo (pnpm workspaces): `packages/engine`, `apps/server`, `apps/client`, `assets/` | Geteilte Typen, ein Build |
-| Echtzeit | **Socket.IO** | Räume, Reconnect, Fallbacks out of the box |
-| Frontend | React + Vite, CSS-Variablen + Container Queries, Framer Motion | Präzise Skalierung, flüssige Kartenanimationen |
-| Übersetzungen | i18next, JSON-Sprachdateien `de.json` / `en.json` | Standard, einfach erweiterbar |
-| Persistenz | **Keine Datenbank.** Räume im Arbeitsspeicher; Server-Konfiguration, Bans und Logs als Dateien | Einfaches Self-Hosting |
-| Auslieferung | Ein Prozess liefert Webclient **und** WebSocket auf einem Port | Ein Port freigeben – fertig |
-| Tests | Vitest (Engine/Server), Playwright (E2E + Screenshot-Tests je Auflösung) | |
+| Bereich       | Wahl                                                                                           | Begründung                                     |
+| ------------- | ---------------------------------------------------------------------------------------------- | ---------------------------------------------- |
+| Sprache       | **TypeScript** überall                                                                         | Eine Regel-Engine für Client, Server und Bots  |
+| Repo-Struktur | Monorepo (pnpm workspaces): `packages/engine`, `apps/server`, `apps/client`, `assets/`         | Geteilte Typen, ein Build                      |
+| Echtzeit      | **Socket.IO**                                                                                  | Räume, Reconnect, Fallbacks out of the box     |
+| Frontend      | React + Vite, CSS-Variablen + Container Queries, Framer Motion                                 | Präzise Skalierung, flüssige Kartenanimationen |
+| Übersetzungen | i18next, JSON-Sprachdateien `de.json` / `en.json`                                              | Standard, einfach erweiterbar                  |
+| Persistenz    | **Keine Datenbank.** Räume im Arbeitsspeicher; Server-Konfiguration, Bans und Logs als Dateien | Einfaches Self-Hosting                         |
+| Auslieferung  | Ein Prozess liefert Webclient **und** WebSocket auf einem Port                                 | Ein Port freigeben – fertig                    |
+| Tests         | Vitest (Engine/Server), Playwright (E2E + Screenshot-Tests je Auflösung)                       |                                                |
 
 **Grundprinzipien**
+
 1. **Server ist autoritativ** – der Client sendet nur Absichten („spiele Karte X“), der Server prüft gegen die Engine. Kein Schummeln möglich.
 2. **Verdeckte Information** – jeder Client erhält nur seine eigene Hand; fremde Hände werden nie übertragen.
 3. **Engine als reine Funktionen** – `applyAction(state, action) → newState`; deterministisch, testbar, auch für Bot-Simulationen nutzbar.
@@ -123,11 +131,11 @@ Hinweise: Löscht ein Spieler seine Browserdaten, bekommt er eine neue Identitä
 
 Bots laufen auf dem Server und nutzen dieselbe Schnittstelle wie Menschen (sie sehen nur ihre eigene Sicht auf den Spielstand).
 
-| Stufe | Name DE / EN | Ansage | Kartenspiel |
-|---|---|---|---|
-| Leicht | *Lehrling / Apprentice* | Grobe Schätzung (Arkane + hohe Trümpfe) mit Zufall | Zufällige legale Karte mit leichter Tendenz |
-| Mittel | *Magier / Mage* | Gewichtete Kartenstärke je Trumpf, Position und Spielerzahl | Regelbasiert: „Brauche ich noch Stiche?“ → billig gewinnen bzw. gezielt abwerfen |
-| Schwer | *Erzmagier / Archmage* | Monte-Carlo-Simulation der Ansage | **Determinisierung**: fremde Hände mehrfach passend zum bisherigen Spielverlauf auslosen, Züge simulieren, besten Zug wählen |
+| Stufe  | Name DE / EN            | Ansage                                                      | Kartenspiel                                                                                                                  |
+| ------ | ----------------------- | ----------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
+| Leicht | _Lehrling / Apprentice_ | Grobe Schätzung (Arkane + hohe Trümpfe) mit Zufall          | Zufällige legale Karte mit leichter Tendenz                                                                                  |
+| Mittel | _Magier / Mage_         | Gewichtete Kartenstärke je Trumpf, Position und Spielerzahl | Regelbasiert: „Brauche ich noch Stiche?“ → billig gewinnen bzw. gezielt abwerfen                                             |
+| Schwer | _Erzmagier / Archmage_  | Monte-Carlo-Simulation der Ansage                           | **Determinisierung**: fremde Hände mehrfach passend zum bisherigen Spielverlauf auslosen, Züge simulieren, besten Zug wählen |
 
 - Künstliche Bedenkzeit (0,8–2 s, in der Lobby einstellbar).
 - Eigene Namen und Wappen („Bruder Anselm“, „Hexe Morwen“, „Ser Galbrecht“ …).
@@ -138,8 +146,9 @@ Bots laufen auf dem Server und nutzen dieselbe Schnittstelle wie Menschen (sie s
 ## 6. Design – Mittelalter-Fantasy
 
 ### 6.1 Stil
+
 - **Farbwelt:** dunkles Eichenholz, Pergament-Beige, Blattgold, tiefes Weinrot, Nachtblau; warmes Kerzenlicht als Akzent.
-- **Typografie (OFL-lizenziert):** *Cinzel Decorative* / *Cinzel* für Überschriften und Kartenwerte, *EB Garamond* für Fließtext.
+- **Typografie (OFL-lizenziert):** _Cinzel Decorative_ / _Cinzel_ für Überschriften und Kartenwerte, _EB Garamond_ für Fließtext.
 - **Spieltisch:** runder Holztisch von oben, Spieler als Wappenschilde rundherum, Trumpfkarte auf einem Steinsockel in der Mitte.
 - **Karten:** jedes Haus mit Wappentier und eigener Farbe; Arkane und Gaukler als Figurenkarten; Rückseite mit Runensiegel.
 - **UI-Elemente:** Pergamentrollen für Ansage und Wertung, Wachssiegel als Buttons, Wertungsblock als „Chronik“.
@@ -147,22 +156,24 @@ Bots laufen auf dem Server und nutzen dieselbe Schnittstelle wie Menschen (sie s
 - **Barrierefreiheit:** Häuser zusätzlich über Symbole unterscheidbar (Farbenblindheit), Tastaturbedienung, UI-Skalierung.
 
 ### 6.2 Grafikerstellung & freie Ressourcen
+
 Die Grafiken werden im Projekt selbst erstellt, überwiegend als **SVG** (gestochen scharf bei jeder Auflösung, kleine Dateien). Kartenrahmen, Ornamente, Wertziffern und Layout werden per Skript generiert; dazu kommen frei lizenzierte Bausteine:
 
-| Quelle | Wofür | Lizenz |
-|---|---|---|
-| [game-icons.net](https://game-icons.net/about.html) | Wappentiere (Drache, Greif, Hirsch, Löwe), Magierstab, Narrenkappe, Runen, UI-Symbole | CC BY 3.0 – **Namensnennung nötig** |
-| [Kenney – Board Game Pack](https://kenney.nl/assets/boardgame-pack) / [Playing Cards Pack](https://kenney.nl/assets/playing-cards-pack) | Referenz/Platzhalter, Chips, UI-Sounds | CC0 |
-| ambientCG / Poly Haven | Holz-, Stein-, Stofftexturen für Tisch und Hintergrund | CC0 |
-| [OpenGameArt – Parchment](https://opengameart.org/content/parchement-textures) | Pergamenttextur | CC0 (je Datei prüfen) |
-| Google Fonts | Cinzel, EB Garamond | SIL OFL |
-| OpenGameArt / Freesound (CC0-Filter) | Musik und Soundeffekte | CC0 / CC BY (je Datei prüfen) |
+| Quelle                                                                                                                                  | Wofür                                                                                 | Lizenz                              |
+| --------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- | ----------------------------------- |
+| [game-icons.net](https://game-icons.net/about.html)                                                                                     | Wappentiere (Drache, Greif, Hirsch, Löwe), Magierstab, Narrenkappe, Runen, UI-Symbole | CC BY 3.0 – **Namensnennung nötig** |
+| [Kenney – Board Game Pack](https://kenney.nl/assets/boardgame-pack) / [Playing Cards Pack](https://kenney.nl/assets/playing-cards-pack) | Referenz/Platzhalter, Chips, UI-Sounds                                                | CC0                                 |
+| ambientCG / Poly Haven                                                                                                                  | Holz-, Stein-, Stofftexturen für Tisch und Hintergrund                                | CC0                                 |
+| [OpenGameArt – Parchment](https://opengameart.org/content/parchement-textures)                                                          | Pergamenttextur                                                                       | CC0 (je Datei prüfen)               |
+| Google Fonts                                                                                                                            | Cinzel, EB Garamond                                                                   | SIL OFL                             |
+| OpenGameArt / Freesound (CC0-Filter)                                                                                                    | Musik und Soundeffekte                                                                | CC0 / CC BY (je Datei prüfen)       |
 
 - Jede verwendete Datei wird mit Quelle, Autor und Lizenz in `CREDITS.md` erfasst und im Spiel unter **„Credits“** angezeigt.
 - Bei OpenGameArt ist die Lizenz pro Upload unterschiedlich (teils CC BY-SA) – nur CC0/CC BY übernehmen.
 - Die Grafiken sind austauschbar angelegt (ein Ordner pro „Kartenset“), sodass später ein Illustrator gemalte Motive einsetzen kann, ohne Code zu ändern.
 
 ### 6.3 Darstellung je Fenstergröße (Desktop-Fokus)
+
 Ein Stichspiel hat große Hände (bis zu **20 Karten** bei 3 Spielern) – die Skalierung ist daher ein Kernthema, keine Nebensache.
 
 - **Referenzlayout 1920×1080**; alle Maße werden aus einem Skalierungsfaktor abgeleitet (`--ui-scale`, berechnet aus Fensterbreite und -höhe, begrenzt durch `clamp()`).
@@ -192,11 +203,12 @@ Ein Stichspiel hat große Hände (bis zu **20 Karten** bei 3 Spielern) – die S
 Ziel: Jeder kann mit wenigen Schritten einen eigenen Arkanum-Server betreiben – auf einem gemieteten Server (VPS), dem eigenen PC oder einem Raspberry Pi.
 
 ### 8.1 Bereitstellung
-| Variante | Inhalt | Start |
-|---|---|---|
-| **Docker** | Offizielles Image | `docker run -d -p 25590:25590 -v ./data:/data arkanum/server` |
-| **ZIP-Download** | Ausführbare Einzeldatei für Windows/Linux/macOS (Node-Runtime eingebettet), Startskripte | `start.bat` / `./start.sh` |
-| **Für Bastler** | Quellcode | `pnpm install && pnpm start` |
+
+| Variante         | Inhalt                                                                                   | Start                                                         |
+| ---------------- | ---------------------------------------------------------------------------------------- | ------------------------------------------------------------- |
+| **Docker**       | Offizielles Image                                                                        | `docker run -d -p 25590:25590 -v ./data:/data arkanum/server` |
+| **ZIP-Download** | Ausführbare Einzeldatei für Windows/Linux/macOS (Node-Runtime eingebettet), Startskripte | `start.bat` / `./start.sh`                                    |
+| **Für Bastler**  | Quellcode                                                                                | `pnpm install && pnpm start`                                  |
 
 Beim ersten Start legt der Server – wie Minecraft – seine Dateien an:
 
@@ -210,6 +222,7 @@ data/
 ```
 
 ### 8.2 `server.properties` (Auszug)
+
 ```properties
 server-name=Zur Goldenen Gans
 motd=Willkommen in der Taverne!
@@ -226,21 +239,23 @@ max-bot-difficulty=archmage
 ```
 
 ### 8.3 Server-Konsole
+
 Befehle direkt im Terminal bzw. über `docker attach`:
 
-| Befehl | Wirkung |
-|---|---|
-| `list` | Verbundene Spieler mit Tag und Raum |
-| `rooms` | Offene Räume und Spielstatus |
-| `say <Text>` | Nachricht an alle Spieler |
-| `kick <Tag> [Grund]` | Spieler entfernen (Bot übernimmt den Platz) |
-| `ban <Tag>` / `ban-ip <IP>` / `pardon <Tag>` | Sperren und Entsperren |
-| `op <Tag>` / `deop <Tag>` | In-Game-Adminrechte vergeben |
-| `close <Raumcode>` | Raum schließen |
-| `reload` | Konfiguration neu laden, ohne Neustart |
-| `stop` | Server sauber herunterfahren (laufende Spiele werden benachrichtigt) |
+| Befehl                                       | Wirkung                                                              |
+| -------------------------------------------- | -------------------------------------------------------------------- |
+| `list`                                       | Verbundene Spieler mit Tag und Raum                                  |
+| `rooms`                                      | Offene Räume und Spielstatus                                         |
+| `say <Text>`                                 | Nachricht an alle Spieler                                            |
+| `kick <Tag> [Grund]`                         | Spieler entfernen (Bot übernimmt den Platz)                          |
+| `ban <Tag>` / `ban-ip <IP>` / `pardon <Tag>` | Sperren und Entsperren                                               |
+| `op <Tag>` / `deop <Tag>`                    | In-Game-Adminrechte vergeben                                         |
+| `close <Raumcode>`                           | Raum schließen                                                       |
+| `reload`                                     | Konfiguration neu laden, ohne Neustart                               |
+| `stop`                                       | Server sauber herunterfahren (laufende Spiele werden benachrichtigt) |
 
 ### 8.4 Verbinden & Netzwerk
+
 - Spieler öffnen einfach `http://<server-adresse>:25590` im Browser – der Server liefert das Spiel selbst aus, es muss nur **ein Port** freigegeben werden.
 - **HTTPS/eigene Domain:** dokumentierte Vorlage mit Caddy als Reverse Proxy (automatische Zertifikate).
 - **Heimbetrieb:** Anleitung zur Portweiterleitung im Router.
@@ -254,14 +269,16 @@ Befehle direkt im Terminal bzw. über `docker attach`:
 
 Jede Phase endet mit einem **lauffähigen, testbaren Stand**. Aufwandsangaben sind grobe Schätzungen.
 
-### Phase 0 – Grundlagen *(~2–3 Tage)*
+### Phase 0 – Grundlagen _(~2–3 Tage)_
+
 - Spielname und Bezeichnungen festlegen
 - Monorepo anlegen (`engine`, `server`, `client`, `assets`), Linting, Vitest, CI (GitHub Actions)
 - i18n-Gerüst (DE/EN) und Skalierungs-Grundgerüst von Anfang an einbauen
 
 **Abnahme:** `pnpm install && pnpm test && pnpm dev` läuft grün; CI baut bei jedem Push.
 
-### Phase 1 – Regel-Engine *(~1 Woche)*
+### Phase 1 – Regel-Engine _(~1 Woche)_
+
 - Datenmodell: `Card`, `Suit`, `Player`, `GameState`, `RoundState`, `Trick`, `Action`
 - Mischen (mit Seed), Austeilen, Trumpfbestimmung inkl. Trumpfwahl, Ansage inkl. Varianten
 - Legalitätsprüfung, Stichauswertung, Wertung, Geberrotation, Spielende
@@ -269,14 +286,16 @@ Jede Phase endet mit einem **lauffähigen, testbaren Stand**. Aufwandsangaben si
 
 **Abnahme:** ≥ 95 % Testabdeckung der Engine; tausende zufällige Komplettspiele laufen fehlerfrei durch.
 
-### Phase 2 – Lokaler Prototyp mit Basis-Bots *(~1–1,5 Wochen)*
+### Phase 2 – Lokaler Prototyp mit Basis-Bots _(~1–1,5 Wochen)_
+
 - Schlichter Spieltisch mit dynamischem Hand-Fächer und Tischlayout für 3–6 Spieler
-- Bot-Stufen *Lehrling* und *Magier*
+- Bot-Stufen _Lehrling_ und _Magier_
 - Namenseingabe, Sprachumschaltung DE/EN
 
 **Abnahme:** Komplettes Spiel gegen 2–5 Bots spielbar; korrekte Darstellung bei 1280×720 bis 2560×1440.
 
-### Phase 3 – Multiplayer-Server *(~1,5–2 Wochen)*
+### Phase 3 – Multiplayer-Server _(~1,5–2 Wochen)_
+
 - Node.js-Server mit Socket.IO, liefert den Client mit aus
 - Spieler-Identität: Name + eindeutiger Tag + geheimer Schlüssel; Namensänderung live
 - Räume mit 6-stelligem Code / Einladungslink
@@ -285,7 +304,8 @@ Jede Phase endet mit einem **lauffähigen, testbaren Stand**. Aufwandsangaben si
 
 **Abnahme:** 3–6 Personen auf verschiedenen Rechnern spielen eine komplette Partie; Neuladen bringt den Spieler an seinen Platz zurück; Tags sind eindeutig.
 
-### Phase 4 – Lobby & Bots im Multiplayer *(~1 Woche)*
+### Phase 4 – Lobby & Bots im Multiplayer _(~1 Woche)_
+
 - Lobby mit Sitzplätzen, Bereit-Status, Host-Rechten (Kick, Start, Einstellungen)
 - „Bot hinzufügen“ pro freiem Platz mit Stufenauswahl
 - Spielvarianten, Zugzeit, Bot-Geschwindigkeit; Bot-Übernahme bei Verbindungsabbruch
@@ -293,7 +313,8 @@ Jede Phase endet mit einem **lauffähigen, testbaren Stand**. Aufwandsangaben si
 
 **Abnahme:** Gemischte Runden aus Menschen und Bots; Spieler verlässt das Spiel → Bot übernimmt nahtlos. **→ MVP**
 
-### Phase 5 – Grafik, Design & UX *(~2–3 Wochen, teilweise parallel ab Phase 3)*
+### Phase 5 – Grafik, Design & UX _(~2–3 Wochen, teilweise parallel ab Phase 3)_
+
 - Styleguide (Farben, Schriften, Komponenten)
 - Kartenset als SVG: 4 Häuser × 13 + 4 Arkane + 4 Gaukler + Rückseite; Tisch, Wappenschilde, Pergament-UI
 - Freie Ressourcen einbinden, `CREDITS.md` und Credits-Bildschirm
@@ -303,14 +324,16 @@ Jede Phase endet mit einem **lauffähigen, testbaren Stand**. Aufwandsangaben si
 
 **Abnahme:** Alle Bildschirme im finalen Stil; Screenshot-Tests aller Zielauflösungen bestanden; Usability-Test mit 3–5 Personen.
 
-### Phase 6 – Starke KI *(~1–2 Wochen)*
+### Phase 6 – Starke KI _(~1–2 Wochen)_
+
 - Kartenzählen, Fehlfarben-Erkennung
 - Monte-Carlo/Determinisierung für Ansage und Kartenwahl; < 500 ms pro Zug, ggf. Worker-Threads
 - Bot-Arena: automatische Turniere zur Balance-Messung
 
-**Abnahme:** *Erzmagier* schlägt *Magier* in ≥ 60 % von 1.000 simulierten Partien.
+**Abnahme:** _Erzmagier_ schlägt _Magier_ in ≥ 60 % von 1.000 simulierten Partien.
 
-### Phase 7 – Self-Hosting-Paket *(~1–1,5 Wochen)*
+### Phase 7 – Self-Hosting-Paket _(~1–1,5 Wochen)_
+
 - `server.properties`, Ban-/Op-Listen, Logrotation, Konsole mit Befehlen aus 8.3
 - Server-Passwort, MOTD, `/api/status`
 - Docker-Image und ZIP-Pakete für Windows/Linux/macOS mit Startskripten
@@ -318,7 +341,8 @@ Jede Phase endet mit einem **lauffähigen, testbaren Stand**. Aufwandsangaben si
 
 **Abnahme:** Ein unbeteiligter Tester setzt anhand der Anleitung in unter 15 Minuten einen Server auf und spielt mit Freunden.
 
-### Phase 8 – Qualitätssicherung & Veröffentlichung *(~1 Woche)*
+### Phase 8 – Qualitätssicherung & Veröffentlichung _(~1 Woche)_
+
 - E2E-Tests Lobby → Spiel → Wertung in beiden Sprachen
 - Lasttest (z. B. 100 parallele Räume mit Bots) auf einem kleinen Server
 - Versionierung, Changelog, Release-Pipeline (Image + ZIPs automatisch bauen)
@@ -326,7 +350,8 @@ Jede Phase endet mit einem **lauffähigen, testbaren Stand**. Aufwandsangaben si
 
 **Abnahme:** Beta ohne kritische Fehler; Ressourcenziel aus 8.4 bestätigt.
 
-### Phase 9 – Weiterentwicklung *(fortlaufend)*
+### Phase 9 – Weiterentwicklung _(fortlaufend)_
+
 - Chat und Schnellreaktionen („Huzzah!“, „Verflucht!“)
 - Lokale Statistiken im Browser (ohne Accounts)
 - Eigene Varianten/Sonderkarten, alternative Kartensets und Tische
@@ -338,17 +363,17 @@ Jede Phase endet mit einem **lauffähigen, testbaren Stand**. Aufwandsangaben si
 
 ## 10. Zeitübersicht
 
-| Phase | Inhalt | Dauer (ca.) | Ergebnis |
-|---|---|---|---|
-| 0 | Setup | 0,5 Wo. | Projektgerüst |
-| 1 | Regel-Engine | 1 Wo. | Getestete Spiellogik |
-| 2 | Lokaler Prototyp | 1–1,5 Wo. | Solo gegen Bots spielbar |
-| 3 | Multiplayer | 1,5–2 Wo. | Online mit Freunden |
-| 4 | Lobby & Bots | 1 Wo. | **MVP** |
-| 5 | Grafik & UX | 2–3 Wo. | Finale Optik |
-| 6 | Starke KI | 1–2 Wo. | Herausfordernde Bots |
-| 7 | Self-Hosting | 1–1,5 Wo. | Server-Paket |
-| 8 | Release | 1 Wo. | Version 1.0 |
+| Phase | Inhalt           | Dauer (ca.) | Ergebnis                 |
+| ----- | ---------------- | ----------- | ------------------------ |
+| 0     | Setup            | 0,5 Wo.     | Projektgerüst            |
+| 1     | Regel-Engine     | 1 Wo.       | Getestete Spiellogik     |
+| 2     | Lokaler Prototyp | 1–1,5 Wo.   | Solo gegen Bots spielbar |
+| 3     | Multiplayer      | 1,5–2 Wo.   | Online mit Freunden      |
+| 4     | Lobby & Bots     | 1 Wo.       | **MVP**                  |
+| 5     | Grafik & UX      | 2–3 Wo.     | Finale Optik             |
+| 6     | Starke KI        | 1–2 Wo.     | Herausfordernde Bots     |
+| 7     | Self-Hosting     | 1–1,5 Wo.   | Server-Paket             |
+| 8     | Release          | 1 Wo.       | Version 1.0              |
 
 **MVP (Phasen 0–4): ca. 5–6 Wochen · Version 1.0: ca. 10–14 Wochen.**
 
@@ -356,15 +381,14 @@ Jede Phase endet mit einem **lauffähigen, testbaren Stand**. Aufwandsangaben si
 
 ## 11. Entscheidungen
 
-| Thema | Entscheidung |
-|---|---|
-| Spielernamen | Frei änderbar, plus eindeutiger Tag (`Name#K7Q2`) |
-| Accounts | Keine – offenes Konzept, Identität nur im Browser |
-| Grafiken | Selbst erstellt (SVG) + frei lizenzierte Ressourcen mit Credits |
-| Plattform | Desktop zuerst, sorgfältige Skalierung je Fenstergröße |
-| Sprachen | Deutsch und Englisch |
-| Hosting | Self-Hosting wie Minecraft: Docker/ZIP, `server.properties`, Konsole |
-| Spielname | **Arkanum** |
-| Sonderkarten | **Arkane** (A) und **Gaukler** (G / EN: Jester, J) |
-
-**Noch offen:** Standard-Port (vorläufig 25590).
+| Thema         | Entscheidung                                                         |
+| ------------- | -------------------------------------------------------------------- |
+| Spielernamen  | Frei änderbar, plus eindeutiger Tag (`Name#K7Q2`)                    |
+| Accounts      | Keine – offenes Konzept, Identität nur im Browser                    |
+| Grafiken      | Selbst erstellt (SVG) + frei lizenzierte Ressourcen mit Credits      |
+| Plattform     | Desktop zuerst, sorgfältige Skalierung je Fenstergröße               |
+| Sprachen      | Deutsch und Englisch                                                 |
+| Hosting       | Self-Hosting wie Minecraft: Docker/ZIP, `server.properties`, Konsole |
+| Spielname     | **Arkanum**                                                          |
+| Sonderkarten  | **Arkane** (A) und **Gaukler** (G / EN: Jester, J)                   |
+| Standard-Port | **25590**                                                            |

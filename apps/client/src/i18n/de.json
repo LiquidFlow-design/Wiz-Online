@@ -1,0 +1,39 @@
+{
+  "app": {
+    "title": "Arkanum",
+    "tagline": "Das Spiel der verborgenen Mächte"
+  },
+  "menu": {
+    "yourName": "Dein Name",
+    "namePlaceholder": "Wie sollen dich die anderen nennen?",
+    "tagHint": "Deine eindeutige Kennung wird beim Verbinden vergeben.",
+    "solo": "Solo gegen Bots",
+    "createRoom": "Raum erstellen",
+    "joinRoom": "Raum beitreten",
+    "comingSoon": "Bald verfügbar"
+  },
+  "settings": {
+    "language": "Sprache",
+    "uiScale": "UI-Größe"
+  },
+  "server": {
+    "connecting": "Verbinde mit Server …",
+    "offline": "Server nicht erreichbar",
+    "version": "Version {{version}}"
+  },
+  "cards": {
+    "arcane": "Arkane",
+    "arcaneSymbol": "A",
+    "jester": "Gaukler",
+    "jesterSymbol": "G",
+    "suits": {
+      "dragon": "Haus des Drachen",
+      "gryphon": "Haus des Greifen",
+      "stag": "Haus des Hirsches",
+      "lion": "Haus des Löwen"
+    }
+  },
+  "preview": {
+    "title": "Die Karten"
+  }
+}

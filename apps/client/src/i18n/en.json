@@ -1,0 +1,39 @@
+{
+  "app": {
+    "title": "Arkanum",
+    "tagline": "The Game of Hidden Powers"
+  },
+  "menu": {
+    "yourName": "Your name",
+    "namePlaceholder": "What should the others call you?",
+    "tagHint": "Your unique tag is assigned when you connect.",
+    "solo": "Solo against bots",
+    "createRoom": "Create room",
+    "joinRoom": "Join room",
+    "comingSoon": "Coming soon"
+  },
+  "settings": {
+    "language": "Language",
+    "uiScale": "UI size"
+  },
+  "server": {
+    "connecting": "Connecting to server …",
+    "offline": "Server unreachable",
+    "version": "Version {{version}}"
+  },
+  "cards": {
+    "arcane": "Arcane",
+    "arcaneSymbol": "A",
+    "jester": "Jester",
+    "jesterSymbol": "J",
+    "suits": {
+      "dragon": "House of the Wyrm",
+      "gryphon": "House of the Gryphon",
+      "stag": "House of the Stag",
+      "lion": "House of the Lion"
+    }
+  },
+  "preview": {
+    "title": "The Cards"
+  }
+}
