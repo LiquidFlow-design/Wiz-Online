@@ -7,8 +7,24 @@ on:
 jobs:
   build-and-test:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     steps:
-      - uses: actions/checkout@v4
+      # This repository uses the SHA-256 object format. actions/checkout always
+      # initialises a SHA-1 repository and then cannot find the commit, so the
+      # checkout is done by hand.
+      - name: Checkout (SHA-256 repository)
+        env:
+          TOKEN: ${{ github.token }}
+          REPO: ${{ github.server_url }}/${{ github.repository }}
+          REF: ${{ github.ref }}
+        run: |
+          git init --object-format=sha256 .
+          git remote add origin "$REPO"
+          AUTH=$(printf 'x-access-token:%s' "$TOKEN" | base64 -w0)
+          git -c http.extraheader="AUTHORIZATION: basic $AUTH" fetch --no-tags --depth=1 origin "$REF"
+          git checkout --detach FETCH_HEAD
+          git log -1 --format='Checked out %H'
       - uses: pnpm/action-setup@v4
       - uses: actions/setup-node@v4
         with:
