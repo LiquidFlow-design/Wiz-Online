@@ -1,7 +1,7 @@
 # Konzept: Online-Stichkartenspiel im Mittelalter-Fantasy-Stil
 
-> **Arbeitstitel:** *Arkanum – Das Spiel der Zauberer* (Platzhalter, siehe Abschnitt 2.4)
-> **Stand:** Konzept v0.2 – Dezember 2026 (eingearbeitet: Spieler-IDs, keine Accounts, eigene Grafiken, Desktop-Fokus, DE/EN, Self-Hosting)
+> **Spielname:** *Arkanum* (siehe Abschnitt 2.4)
+> **Stand:** Konzept v0.3 – Dezember 2026 (Name *Arkanum* festgelegt, Sonderkarten *Arkane* und *Gaukler*)
 
 ---
 
@@ -25,17 +25,17 @@ Jede Runde sagen alle Spieler vorher an, wie viele Stiche sie machen werden – 
 ### 2.1 Material
 60 Karten:
 - 4 Farben × Werte 1–13 (52 Karten)
-- 4 × **Zauberer** (schlägt alles)
-- 4 × **Narr** (verliert immer)
+- 4 × **Arkane** – Symbol **A** (schlägt alles)
+- 4 × **Gaukler** – Symbol **G** (verliert immer)
 
 ### 2.2 Ablauf
 | Schritt | Beschreibung |
 |---|---|
 | **Runden** | 3–6 Spieler. In Runde *n* erhält jeder *n* Karten. Rundenanzahl = 60 / Spielerzahl (3 → 20, 4 → 15, 5 → 12, 6 → 10). |
-| **Trumpf** | Die oberste Karte des Reststapels wird aufgedeckt. Farbkarte → diese Farbe ist Trumpf. Narr → kein Trumpf. Zauberer → der Geber wählt die Trumpffarbe. In der letzten Runde gibt es keinen Trumpf. |
+| **Trumpf** | Die oberste Karte des Reststapels wird aufgedeckt. Farbkarte → diese Farbe ist Trumpf. Gaukler → kein Trumpf. Arkane → der Geber wählt die Trumpffarbe. In der letzten Runde gibt es keinen Trumpf. |
 | **Ansage** | Reihum (links vom Geber beginnend) sagt jeder an, wie viele Stiche er macht (0 bis *n*). |
-| **Stichspiel** | Farbe muss bedient werden; Zauberer und Narr dürfen jederzeit gespielt werden. Wird mit einem Narren eröffnet, bestimmt die erste Farbkarte die Farbe. Wird mit einem Zauberer eröffnet, ist die Farbe frei. |
-| **Stichgewinn** | Erster Zauberer gewinnt → sonst höchster Trumpf → sonst höchste Karte der angespielten Farbe. Nur Narren im Stich → der erste Narr gewinnt. |
+| **Stichspiel** | Farbe muss bedient werden; Arkane und Gaukler dürfen jederzeit gespielt werden. Wird mit einem Gaukler eröffnet, bestimmt die erste Farbkarte die Farbe. Wird mit einer Arkane eröffnet, ist die Farbe frei. |
+| **Stichgewinn** | Erste Arkane gewinnt → sonst höchster Trumpf → sonst höchste Karte der angespielten Farbe. Nur Gaukler im Stich → der erste Gaukler gewinnt. |
 | **Wertung** | Ansage exakt erfüllt: **20 + 10 je Stich**. Daneben: **−10 je Stich Abweichung**. |
 
 ### 2.3 Optionale Varianten (Lobby-Einstellungen)
@@ -46,16 +46,22 @@ Jede Runde sagen alle Spieler vorher an, wie viele Stiche sie machen werden – 
 ### 2.4 Name und eigene Gestaltung
 Spielmechaniken sind nicht urheberrechtlich geschützt, **Name, Logo, Illustrationen und Texte** des Originals aber schon („Wizard“ ist eine eingetragene Marke). Deshalb eigener Name und eigene Bezeichnungen:
 
-| Element | Deutsch | Englisch |
-|---|---|---|
-| Zauberer-Karte | **Erzmagier** | **Archmage** |
-| Narren-Karte | **Gaukler** | **Jester** |
-| Farbe Rot | **Haus des Drachen** | *House of the Wyrm* |
-| Farbe Blau | **Haus des Greifen** | *House of the Gryphon* |
-| Farbe Grün | **Haus des Hirsches** | *House of the Stag* |
-| Farbe Gelb | **Haus des Löwen** | *House of the Lion* |
+| Element | Deutsch | Symbol DE | Englisch | Symbol EN |
+|---|---|---|---|---|
+| Höchste Sonderkarte (schlägt alles) | **Arkane** | **A** | **Arcane** | **A** |
+| Niedrigste Sonderkarte (verliert immer) | **Gaukler** | **G** | **Jester** | **J** |
+| Farbe Rot | **Haus des Drachen** | – | *House of the Wyrm* | – |
+| Farbe Blau | **Haus des Greifen** | – | *House of the Gryphon* | – |
+| Farbe Grün | **Haus des Hirsches** | – | *House of the Stag* | – |
+| Farbe Gelb | **Haus des Löwen** | – | *House of the Lion* | – |
 
-Namensvorschläge für das Spiel: *Arkanum*, *Zauberstich*, *Runenruf*, *Stich & Stab*.
+Der Spielname **Arkanum** und die Sonderkarte **Arkane** gehören zusammen: Die Arkanen sind die Träger der verborgenen Macht, nach der das Spiel benannt ist.
+
+**Kartengestaltung der Sonderkarten**
+- **Arkane:** großes **A** in den Ecken, in der Mitte eine leuchtende Rune bzw. ein schwebendes Arkanum-Siegel; violett-goldener Rahmen. Jede der vier Arkanen bekommt ein eigenes Motiv (z. B. Seherin, Runenmeister, Sternendeuter, Flammenrufer), aber dieselbe Spielwirkung.
+- **Gaukler:** großes **G** (EN: **J**) in den Ecken, Narrenkappe, Würfel oder Jonglierbälle; schlichter, grau-bunter Rahmen. Ebenfalls vier unterschiedliche Motive.
+- Die Ecksymbole kommen aus der Sprachdatei, d. h. sie wechseln automatisch mit der Sprache.
+- Farbkarten zeigen 1–13 und das Wappentier ihres Hauses; da es keine Asse gibt, ist das **A** eindeutig.
 
 ---
 
@@ -119,7 +125,7 @@ Bots laufen auf dem Server und nutzen dieselbe Schnittstelle wie Menschen (sie s
 
 | Stufe | Name DE / EN | Ansage | Kartenspiel |
 |---|---|---|---|
-| Leicht | *Lehrling / Apprentice* | Grobe Schätzung (Erzmagier + hohe Trümpfe) mit Zufall | Zufällige legale Karte mit leichter Tendenz |
+| Leicht | *Lehrling / Apprentice* | Grobe Schätzung (Arkane + hohe Trümpfe) mit Zufall | Zufällige legale Karte mit leichter Tendenz |
 | Mittel | *Magier / Mage* | Gewichtete Kartenstärke je Trumpf, Position und Spielerzahl | Regelbasiert: „Brauche ich noch Stiche?“ → billig gewinnen bzw. gezielt abwerfen |
 | Schwer | *Erzmagier / Archmage* | Monte-Carlo-Simulation der Ansage | **Determinisierung**: fremde Hände mehrfach passend zum bisherigen Spielverlauf auslosen, Züge simulieren, besten Zug wählen |
 
@@ -135,9 +141,9 @@ Bots laufen auf dem Server und nutzen dieselbe Schnittstelle wie Menschen (sie s
 - **Farbwelt:** dunkles Eichenholz, Pergament-Beige, Blattgold, tiefes Weinrot, Nachtblau; warmes Kerzenlicht als Akzent.
 - **Typografie (OFL-lizenziert):** *Cinzel Decorative* / *Cinzel* für Überschriften und Kartenwerte, *EB Garamond* für Fließtext.
 - **Spieltisch:** runder Holztisch von oben, Spieler als Wappenschilde rundherum, Trumpfkarte auf einem Steinsockel in der Mitte.
-- **Karten:** jedes Haus mit Wappentier und eigener Farbe; Erzmagier und Gaukler als Figurenkarten; Rückseite mit Runensiegel.
+- **Karten:** jedes Haus mit Wappentier und eigener Farbe; Arkane und Gaukler als Figurenkarten; Rückseite mit Runensiegel.
 - **UI-Elemente:** Pergamentrollen für Ansage und Wertung, Wachssiegel als Buttons, Wertungsblock als „Chronik“.
-- **Animationen & Ton:** Austeilen, Stich einsammeln, Funkeneffekt beim Erzmagier; Tavernenmusik und Kartengeräusche (abschaltbar).
+- **Animationen & Ton:** Austeilen, Stich einsammeln, Runen-/Funkeneffekt beim Ausspielen einer Arkane; Tavernenmusik und Kartengeräusche (abschaltbar).
 - **Barrierefreiheit:** Häuser zusätzlich über Symbole unterscheidbar (Farbenblindheit), Tastaturbedienung, UI-Skalierung.
 
 ### 6.2 Grafikerstellung & freie Ressourcen
@@ -289,7 +295,7 @@ Jede Phase endet mit einem **lauffähigen, testbaren Stand**. Aufwandsangaben si
 
 ### Phase 5 – Grafik, Design & UX *(~2–3 Wochen, teilweise parallel ab Phase 3)*
 - Styleguide (Farben, Schriften, Komponenten)
-- Kartenset als SVG: 4 Häuser × 13 + Erzmagier + Gaukler + Rückseite; Tisch, Wappenschilde, Pergament-UI
+- Kartenset als SVG: 4 Häuser × 13 + 4 Arkane + 4 Gaukler + Rückseite; Tisch, Wappenschilde, Pergament-UI
 - Freie Ressourcen einbinden, `CREDITS.md` und Credits-Bildschirm
 - Animationen, Soundeffekte, Musik mit Lautstärkeregler
 - Feinschliff der Skalierung inkl. Ultrawide, 4K, UI-Größe-Einstellung
@@ -358,5 +364,7 @@ Jede Phase endet mit einem **lauffähigen, testbaren Stand**. Aufwandsangaben si
 | Plattform | Desktop zuerst, sorgfältige Skalierung je Fenstergröße |
 | Sprachen | Deutsch und Englisch |
 | Hosting | Self-Hosting wie Minecraft: Docker/ZIP, `server.properties`, Konsole |
+| Spielname | **Arkanum** |
+| Sonderkarten | **Arkane** (A) und **Gaukler** (G / EN: Jester, J) |
 
-**Noch offen:** endgültiger Spielname und Standard-Port.
+**Noch offen:** Standard-Port (vorläufig 25590).

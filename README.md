@@ -1,4 +1,4 @@
-# Wiz-Online
+# Arkanum (Wiz-Online)
 
 Browserbasiertes Multiplayer-Stichkartenspiel im Mittelalter-Fantasy-Stil, mit KI-Bots.
 
