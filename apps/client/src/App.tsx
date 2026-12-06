@@ -1,5 +1,5 @@
 import { createDeck, type Card } from '@arkanum/engine';
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { LANGUAGES, type Language } from './i18n/index.js';
 import { MAX_USER_SCALE, MIN_USER_SCALE, useUiScale } from './ui/scale.js';
@@ -24,26 +24,63 @@ function useServerStatus(): ServerStatus | null | 'offline' {
   return status;
 }
 
-function CardFace({ card }: { card: Card }) {
+/** A playing card with real CSS-3D thickness, pointer-driven tilt and a specular glare. */
+function CardFace({ card, slot, count }: { card: Card; slot: number; count: number }) {
   const { t } = useTranslation();
+  const body = useRef<HTMLDivElement>(null);
+
   let corner: string;
   let label: string;
-  let className = 'card';
+  let kind: string;
   if (card.kind === 'number') {
     corner = String(card.rank);
     label = t(`cards.suits.${card.suit}`);
-    className += ` card--${card.suit}`;
+    kind = card.suit;
   } else {
     corner = t(`cards.${card.kind}Symbol`);
     label = t(`cards.${card.kind}`);
-    className += ` card--${card.kind}`;
+    kind = card.kind;
   }
+
+  const onMove = (e: React.PointerEvent<HTMLDivElement>): void => {
+    const el = body.current;
+    if (!el) return;
+    const r = e.currentTarget.getBoundingClientRect();
+    const px = (e.clientX - r.left) / r.width;
+    const py = (e.clientY - r.top) / r.height;
+    el.style.setProperty('--rx', `${((0.5 - py) * 24).toFixed(2)}deg`);
+    el.style.setProperty('--ry', `${((px - 0.5) * 30).toFixed(2)}deg`);
+    el.style.setProperty('--gx', `${(px * 100).toFixed(1)}%`);
+    el.style.setProperty('--gy', `${(py * 100).toFixed(1)}%`);
+  };
+  const onLeave = (): void => {
+    const el = body.current;
+    if (!el) return;
+    for (const v of ['--rx', '--ry']) el.style.removeProperty(v);
+  };
+
+  const mid = (count - 1) / 2;
+  const offset = slot - mid;
+  const style = {
+    '--fan-rot': `${(offset * 6).toFixed(2)}deg`,
+    '--fan-drop': (offset * offset * 2.2).toFixed(2),
+  } as React.CSSProperties;
+
   return (
-    <div className={className} title={label}>
-      <span className="card__corner card__corner--top">{corner}</span>
-      <span className="card__center">{corner}</span>
-      <span className="card__label">{label}</span>
-      <span className="card__corner card__corner--bottom">{corner}</span>
+    <div className="fan-slot" style={style}>
+      <div className="card3d" onPointerMove={onMove} onPointerLeave={onLeave} title={label}>
+        <div className="card3d__body" ref={body}>
+          <div className="card3d__edge" />
+          <div className={`card3d__face card--${kind}`}>
+            <span className="card__frame" />
+            <span className="card__corner card__corner--top">{corner}</span>
+            <span className="card__center">{corner}</span>
+            <span className="card__label">{label}</span>
+            <span className="card__corner card__corner--bottom">{corner}</span>
+            <span className="card__glare" />
+          </div>
+        </div>
+      </div>
     </div>
   );
 }
@@ -62,6 +99,11 @@ export function App() {
 
   return (
     <div className="screen">
+      <div className="scene" aria-hidden="true">
+        <div className="scene__wall" />
+        <div className="scene__table" />
+        <div className="scene__light" />
+      </div>
       <header className="title">
         <h1>{t('app.title')}</h1>
         <p className="tagline">{t('app.tagline')}</p>
@@ -92,8 +134,8 @@ export function App() {
       <section className="preview">
         <h2>{t('preview.title')}</h2>
         <div className="card-row">
-          {preview.map((card) => (
-            <CardFace key={card.id} card={card} />
+          {preview.map((card, i) => (
+            <CardFace key={card.id} card={card} slot={i} count={preview.length} />
           ))}
         </div>
       </section>

@@ -1,7 +1,7 @@
 # Konzept: Online-Stichkartenspiel im Mittelalter-Fantasy-Stil
 
 > **Spielname:** _Arkanum_ (siehe Abschnitt 2.4)
-> **Stand:** Konzept v0.3 – Dezember 2026 (Name _Arkanum_ festgelegt, Sonderkarten _Arkane_ und _Gaukler_)
+> **Stand:** Konzept v0.4 – Dezember 2026 (Name _Arkanum_, Sonderkarten _Arkane_ und _Gaukler_, realistischer 2.5D-Look)
 
 ---
 
@@ -146,6 +146,24 @@ Bots laufen auf dem Server und nutzen dieselbe Schnittstelle wie Menschen (sie s
 ## 6. Design – Mittelalter-Fantasy
 
 ### 6.1 Stil
+
+**Realistischer 2.5D-Look.** Das Spiel soll sich wie ein echter Tisch im Kerzenlicht anfühlen, nicht wie eine flache Oberfläche. Umsetzung ohne WebGL, rein mit CSS-3D und SVG – das läuft auf jedem Rechner flüssig und braucht beim Self-Hosting nichts Zusätzliches:
+
+| Baustein                    | Umsetzung                                                                                                                                        |
+| --------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **Tisch**                   | Große Holzfläche als 3D-Ebene, perspektivisch nach hinten gekippt; verläuft am Horizont ins Dunkel. Maserung aus Textur, warmes Licht im Zentrum |
+| **Licht**                   | Kerzenschein mit Vignette und leichtem Flackern, feines Filmkorn; alles schaltbar (Option „Reduzierte Effekte“)                                  |
+| **Karten**                  | Echte Dicke (Kantenschicht), weicher Kontaktschatten auf dem Tisch, Papierfasern, Neigung zur Maus und wandernder Glanzpunkt                     |
+| **Hand**                    | Fächer mit Drehpunkt unterhalb der Karten; die Karte unter der Maus hebt sich an und wird ganz sichtbar                                          |
+| **Pergament & Siegel**      | Pergament liegt leicht gekippt auf dem Tisch, mit Faserung und abgedunkelten Rändern; Knöpfe als gewölbte Wachssiegel mit Glanz und Druckeffekt  |
+| **Gold**                    | Titel und Rahmen der Arkanen mit Metallverlauf, harter Unterkante und Leuchten                                                                   |
+| **Stich einsammeln, Geben** | Karten fliegen auf Bogenbahnen mit leichter Drehung, werfen dabei Schatten und landen mit kurzem „Aufsetzen“                                     |
+
+- **Texturen:** zunächst prozedural als SVG im Projekt erzeugt (keine Lizenzfragen, winzige Dateigröße); in Phase 5 werden sie bei Bedarf durch fotografische CC0-Texturen (ambientCG/Poly Haven) ersetzt.
+- **Leistung:** Nur `transform` und `opacity` werden animiert; Schatten und Texturen sind statisch. Ziel: 60 FPS auf einem durchschnittlichen Büro-Rechner.
+- **Ausbaustufe (nach 1.0, optional):** Kompletter 3D-Tisch mit three.js (echte Beleuchtung, Kamerafahrten), falls Bedarf besteht. Die Spiellogik bleibt davon unberührt.
+
+**Grundstil**
 
 - **Farbwelt:** dunkles Eichenholz, Pergament-Beige, Blattgold, tiefes Weinrot, Nachtblau; warmes Kerzenlicht als Akzent.
 - **Typografie (OFL-lizenziert):** _Cinzel Decorative_ / _Cinzel_ für Überschriften und Kartenwerte, _EB Garamond_ für Fließtext.
@@ -317,6 +335,8 @@ Jede Phase endet mit einem **lauffähigen, testbaren Stand**. Aufwandsangaben si
 
 - Styleguide (Farben, Schriften, Komponenten)
 - Kartenset als SVG: 4 Häuser × 13 + 4 Arkane + 4 Gaukler + Rückseite; Tisch, Wappenschilde, Pergament-UI
+- 2.5D-Szene fertigstellen: 3D-Tisch mit Sitzplätzen, Kartendeck mit Rückseite, Stichablage, Kartenflug-Animationen, Kontaktschatten und Beleuchtung (Details in 6.1)
+- Option „Reduzierte Effekte“ (kein Flackern, keine Neigung) für schwächere Rechner und Barrierefreiheit
 - Freie Ressourcen einbinden, `CREDITS.md` und Credits-Bildschirm
 - Animationen, Soundeffekte, Musik mit Lautstärkeregler
 - Feinschliff der Skalierung inkl. Ultrawide, 4K, UI-Größe-Einstellung
